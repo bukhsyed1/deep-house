@@ -1,0 +1,6 @@
+version: "1.1.0"
+name: "deep-house"
+title: "Deep House"
+description: "Run the Onyx Break and Nebula deep house lane on Talia Ash's voice, from the Floor Shake recipe through the Dec 1 keeper gate and the Dec 12 flip rule."
+category: "Music and video"
+include_in_prompt: true
